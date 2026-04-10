@@ -1,0 +1,23 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment directories
+Lib/
+Scripts/
+Include/
+share/
+pyvenv.cfg
+.venv/
+venv/
+
+# Large or generated files
+*.html
+*.log
+*.tmp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
